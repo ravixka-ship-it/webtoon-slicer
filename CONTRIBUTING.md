@@ -5,7 +5,7 @@ Thanks for helping webcomic creators ship faster.
 ## Setup
 
 ```bash
-git clone https://github.com/OWNER/webtoon-slicer
+git clone https://github.com/ravixka-ship-it/webtoon-slicer
 cd webtoon-slicer
 pip install -e .
 python -m pytest
