@@ -1,0 +1,28 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "webtoon-slicer"
+version = "0.1.0"
+description = "Slice tall webcomic pages into platform-ready uploads (800x1280 for WEBTOON Canvas and similar)."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [{ name = "Pasindu Ravishka" }]
+dependencies = ["Pillow>=10"]
+keywords = ["webtoon", "webcomic", "manga", "image-slicing", "canvas"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Multimedia :: Graphics",
+]
+
+[project.scripts]
+webtoon-slicer = "webtoon_slicer.__main__:main"
+
+[project.urls]
+Homepage = "https://github.com/OWNER/webtoon-slicer"
+
+[tool.hatch.build.targets.wheel.packages]
+packages = ["src/webtoon_slicer"]
