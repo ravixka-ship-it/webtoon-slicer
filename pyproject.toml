@@ -22,7 +22,7 @@ classifiers = [
 webtoon-slicer = "webtoon_slicer.__main__:main"
 
 [project.urls]
-Homepage = "https://github.com/OWNER/webtoon-slicer"
+Homepage = "https://github.com/ravixka-ship-it/webtoon-slicer"
 
 [tool.hatch.build.targets.wheel.packages]
 packages = ["src/webtoon_slicer"]
