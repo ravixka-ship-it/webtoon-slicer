@@ -14,6 +14,19 @@ webtoon-slicer episode1_tall.png out/
 # out/slice_001.jpg, out/slice_002.jpg, ... ready to upload in order
 ```
 
+To slice a whole folder, pass it in place of the image:
+
+```bash
+webtoon-slicer season/ out/
+# season/ep01.png -> out/ep01/slice_001.jpg, ...
+# season/ep02.jpg -> out/ep02/slice_001.jpg, ...
+```
+
+The CLI processes PNG, JPG and JPEG files in filename order, without recursing.
+Use unique names before the extension (ignoring case): for example,
+`ep01.png` and `ep01.jpg` would share a folder, so the command stops before
+writing any slices. The same options apply to each page.
+
 Or from Python:
 
 ```python
@@ -41,7 +54,7 @@ episode every week. The tool does exactly one job, fast and losslessly:
 ## Roadmap
 
 - [ ] Smart cuts that avoid slicing through speech balloons / faces
-- [ ] Batch mode for a whole season folder
+- [x] Batch mode for a whole season folder
 - [ ] Thumbnail + series-banner presets
 - [ ] Tapas / GlobalComix size presets
 
